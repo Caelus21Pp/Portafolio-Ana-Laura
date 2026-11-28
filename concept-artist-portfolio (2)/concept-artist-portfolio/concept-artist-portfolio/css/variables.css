@@ -1,0 +1,13 @@
+:root{
+ --matcha:#ABBF9B; --milk:#E6E2D7; --cream:#E4CDB0; --caramel:#A2663C; --coffee:#3F1D0E;
+ --font-display:'Coffee Normal', Georgia, serif; --font-body:Arial, Helvetica, sans-serif;
+ --page-width:1240px; --gutter:clamp(20px,5vw,76px); --radius:22px;
+}
+@font-face{font-family:'Coffee Normal';src:url('../assets/fonts/coffee-normal.ttf') format('truetype');font-display:swap}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--milk);color:var(--coffee);font-family:var(--font-body);line-height:1.55}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+button,a{-webkit-tap-highlight-color:transparent}
+::selection{background:var(--matcha);color:var(--coffee)}

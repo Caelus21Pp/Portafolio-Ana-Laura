@@ -1,0 +1,137 @@
+[
+  {
+    "id": "ilustracion-luz",
+    "title": "Luz entre hojas",
+    "category": "ilustraciones",
+    "description": "Estudio de color y atmósfera para una escena narrativa.",
+    "software": [
+      "Photoshop"
+    ],
+    "year": "2026",
+    "cover": "https://fbyogqthfirpccmiodei.supabase.co/storage/v1/object/public/Proyectos/E6E5D9A5-2238-4A77-ABA1-23EBC321701C.png",
+    "images": [
+      "https://fbyogqthfirpccmiodei.supabase.co/storage/v1/object/public/Proyectos/3F06A0A8-1D83-4151-AC0D-A5BA8504FCA2.png"
+    ],
+    "process": "Exploración de composición, paleta cromática y tratamiento de luz."
+  },
+  {
+    "id": "ilustracion-red bull",
+    "title": "red bull",
+    "category": "ilustraciones",
+    "description": "Estudio de color y atmósfera para una escena narrativa.",
+    "software": [
+      "Photoshop"
+    ],
+    "year": "2026",
+    "cover": "https://fbyogqthfirpccmiodei.supabase.co/storage/v1/object/public/Proyectos/6277689D-F6F1-4163-8F16-D1B15D23532A.png",
+    "images": [
+      "https://fbyogqthfirpccmiodei.supabase.co/storage/v1/object/public/Proyectos/3F5EBCDA-E8A4-44DD-943B-1D28A6C4055F.png",
+      "https://fbyogqthfirpccmiodei.supabase.co/storage/v1/object/public/Proyectos/985D6757-543E-4B68-A51E-B8653B690053.png",
+      "https://fbyogqthfirpccmiodei.supabase.co/storage/v1/object/public/Proyectos/6277689D-F6F1-4163-8F16-D1B15D23532A.png"
+    ],
+    "process": "Exploración de composición, paleta cromática y tratamiento de luz."
+  },
+  {
+    "id": "ilustracion-viaje",
+    "title": "Destello",
+    "category": "ilustraciones",
+    "description": "Ilustración narrativa enfocada en composición.",
+    "software": [
+      "Photoshop"
+    ],
+    "year": "2025",
+    "cover": "https://fbyogqthfirpccmiodei.supabase.co/storage/v1/object/public/Proyectos/F69E87CF-D343-4703-A18A-C5F345E7AC5B.png",
+    "images": [
+      "https://fbyogqthfirpccmiodei.supabase.co/storage/v1/object/public/Proyectos/8B5EC069-079C-4279-8CC8-6783FCCBA097.png"
+    ],
+    "process": "Bocetaje, limpieza, color y acabado final."
+  },
+  {
+    "id": "personaje-nara",
+    "title": "Kita — diseño de personaje",
+    "category": "personajes",
+    "description": "Diseño de personaje de kira",
+    "software": [
+      "Photoshop",
+      "Procreate"
+    ],
+    "year": "2026",
+    "cover": "https://fbyogqthfirpccmiodei.supabase.co/storage/v1/object/public/Proyectos/Captura%20de%20pantalla%202026-11-26%20183955.png",
+    "images": [
+      "https://fbyogqthfirpccmiodei.supabase.co/storage/v1/object/public/Proyectos/Captura%20de%20pantalla%202026-11-26%20183948.png",
+      "https://fbyogqthfirpccmiodei.supabase.co/storage/v1/object/public/Proyectos/1B1C4135-B8FA-4762-8AA0-0C3A7D2F6E21.png",
+      "https://fbyogqthfirpccmiodei.supabase.co/storage/v1/object/public/Proyectos/29B11281-0109-438A-B52A-20704DFAC4BB.png",
+      "https://fbyogqthfirpccmiodei.supabase.co/storage/v1/object/public/Proyectos/6ABF7A8A-A1BC-41EA-AF55-4B218284E421.png"
+    ],
+    "process": "Búsqueda de siluetas,."
+  },
+  {
+    "id": "personaje-Personajes",
+    "title": "diseño de personaje",
+    "category": "personajes",
+    "description": "Diseño de  diversos personaje",
+    "software": [
+      "Photoshop",
+      "Procreate"
+    ],
+    "year": "2026",
+    "cover": "https://fbyogqthfirpccmiodei.supabase.co/storage/v1/object/public/Proyectos/2.png",
+    "images": [
+      "https://fbyogqthfirpccmiodei.supabase.co/storage/v1/object/public/Proyectos/3.png",
+      "https://fbyogqthfirpccmiodei.supabase.co/storage/v1/object/public/Proyectos/5.png",
+      "https://fbyogqthfirpccmiodei.supabase.co/storage/v1/object/public/Proyectos/66.png",
+      "https://fbyogqthfirpccmiodei.supabase.co/storage/v1/object/public/Proyectos/4.png",
+      "https://fbyogqthfirpccmiodei.supabase.co/storage/v1/object/public/Proyectos/666.png",
+      "https://fbyogqthfirpccmiodei.supabase.co/storage/v1/object/public/Proyectos/BBFDDF65-603F-4839-8999-5FEF061EBDAF%20(1).png"
+    ],
+    "process": "Búsqueda de siluetas,."
+  },
+  {
+    "id": "personaje-guardian",
+    "title": "El guardián - Cute death Island",
+    "category": "personajes",
+    "description": "Diseño de personaje con variaciones de forma y accesorios.",
+    "software": [
+      "Procreate"
+    ],
+    "year": "2025",
+    "cover": "https://fbyogqthfirpccmiodei.supabase.co/storage/v1/object/public/Proyectos/Captura%20de%20pantalla%202026-11-26%20184001.png",
+    "images": [
+      "https://fbyogqthfirpccmiodei.supabase.co/storage/v1/object/public/Proyectos/Captura%20de%20pantalla%202026-11-26%20180247.png",
+      "https://fbyogqthfirpccmiodei.supabase.co/storage/v1/object/public/Proyectos/88F232FD-6F30-445C-8D00-31A892FBBE06.png"
+    ],
+    "process": "Desarrollo visual y exploración de materiales."
+  },
+  {
+    "id": "3d-criatura",
+    "title": "Playa",
+    "category": "modelado-3d",
+    "description": "Ejercicio de modelado .",
+    "software": [
+      "Blender"
+    ],
+    "year": "2026",
+    "cover": "https://fbyogqthfirpccmiodei.supabase.co/storage/v1/object/public/Proyectos/Captura%20de%20pantalla%202026-11-26%20190107.png",
+    "images": [
+      "https://fbyogqthfirpccmiodei.supabase.co/storage/v1/object/public/Proyectos/Captura%20de%20pantalla%202026-11-26%20190112.png",
+      "https://fbyogqthfirpccmiodei.supabase.co/storage/v1/object/public/Proyectos/Captura%20de%20pantalla%202026-11-26%20190118%20(1).png"
+    ],
+    "process": "Blockout, modelado, e iluminación."
+  },
+  {
+    "id": "3d-prop",
+    "title": "Objeto de colección",
+    "category": "modelado-3d",
+    "description": "Modelado de prop con atención a silueta y materiales.",
+    "software": [
+      "Blender",
+      "Substance 3D Painter"
+    ],
+    "year": "2025",
+    "cover": "https://fbyogqthfirpccmiodei.supabase.co/storage/v1/object/public/Proyectos/Captura%20de%20pantalla%202026-11-26%20190608.png",
+    "images": [
+      "https://fbyogqthfirpccmiodei.supabase.co/storage/v1/object/public/Proyectos/Captura%20de%20pantalla%202026-11-26%20190618.png"
+    ],
+    "process": "Modelado, UV, texturizado y render."
+  }
+]
